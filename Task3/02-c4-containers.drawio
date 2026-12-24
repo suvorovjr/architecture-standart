@@ -1,0 +1,442 @@
+<mxfile host="65bd71144e" author="Павел Главан">
+    <diagram name="Открытие вклада онлайн · Контейнеры" id="02-c4-containers">
+        <mxGraphModel dx="4353" dy="3032" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="8950" pageHeight="3970" background="#FFFFFF" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=72;fontColor=#162F50;fontStyle=1;" value="Открытие вклада онлайн" vertex="1">
+                    <mxGeometry height="102" width="2380" x="66" y="47" as="geometry"/>
+                </mxCell>
+                <mxCell id="level" parent="1" style="text;html=0;whiteSpace=wrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=54;fontColor=#335B9D;fontStyle=1;" value="C4    /    02     Контейнеры" vertex="1">
+                    <mxGeometry height="102" width="1830" x="7050" y="47" as="geometry"/>
+                </mxCell>
+                <mxCell id="swatch-bank" parent="1" style="rounded=0;fillColor=#E4EEFF;strokeColor=#92B0DF;rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=3;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="1470" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="key-bank" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=34;fontColor=#253E5F;fontStyle=0;" value="Действующие системы банка" vertex="1">
+                    <mxGeometry height="70" width="620" x="1530" y="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="swatch-new" parent="1" style="rounded=0;fillColor=#D5F4EB;strokeColor=#6CB9AA;rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=3;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="2100" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="key-new" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=34;fontColor=#253E5F;fontStyle=0;" value="Новые компоненты" vertex="1">
+                    <mxGeometry height="70" width="620" x="2160" y="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="swatch-partner" parent="1" style="rounded=0;fillColor=#EEE9FF;strokeColor=#9784CD;rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=3;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="2570" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="key-partner" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=34;fontColor=#253E5F;fontStyle=0;" value="Система кол-центра" vertex="1">
+                    <mxGeometry height="70" width="620" x="2630" y="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="swatch-infra" parent="1" style="rounded=0;fillColor=#FFF1D1;strokeColor=#D59E43;rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=3;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="3050" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="key-infra" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=34;fontColor=#253E5F;fontStyle=0;" value="Kafka и CDC" vertex="1">
+                    <mxGeometry height="70" width="620" x="3110" y="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="swatch-carrier" parent="1" style="rounded=0;fillColor=#EFF1F6;strokeColor=#9DAFC6;rounded=1;absoluteArcSize=1;arcSize=10;strokeWidth=3;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="3400" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="key-carrier" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=34;fontColor=#253E5F;fontStyle=0;" value="Внешняя система" vertex="1">
+                    <mxGeometry height="70" width="620" x="3460" y="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="sync" parent="1" style="shape=singleArrow;arrowWidth=0.16;arrowSize=0.25;direction=east;fillColor=#395773;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="38" width="145" x="3870" y="82" as="geometry"/>
+                </mxCell>
+                <mxCell id="label-sync" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=34;fontColor=#253E5F;fontStyle=0;" value="Действие или запрос" vertex="1">
+                    <mxGeometry height="70" width="725" x="4040" y="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="two-way" parent="1" style="shape=doubleArrow;arrowWidth=0.16;arrowSize=0.25;direction=east;fillColor=#395773;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="38" width="145" x="4490" y="82" as="geometry"/>
+                </mxCell>
+                <mxCell id="label-two-way" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=34;fontColor=#253E5F;fontStyle=0;" value="Двусторонний обмен" vertex="1">
+                    <mxGeometry height="70" width="565" x="4660" y="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="async" parent="1" style="shape=singleArrow;arrowWidth=0.16;arrowSize=0.25;direction=east;fillColor=#A76408;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="38" width="145" x="5150" y="82" as="geometry"/>
+                </mxCell>
+                <mxCell id="gap-0" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="42" width="9" x="5168" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="gap-1" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="42" width="9" x="5193" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="gap-2" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="42" width="9" x="5218" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="gap-3" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="42" width="9" x="5243" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="label-async" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=34;fontColor=#253E5F;fontStyle=0;" value="Асинхронный обмен" vertex="1">
+                    <mxGeometry height="70" width="725" x="5320" y="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="band-0" parent="1" style="rounded=0;fillColor=#F2F5FB;strokeColor=none;rounded=1;absoluteArcSize=1;arcSize=36;pointerEvents=0;" value="" vertex="1">
+                    <mxGeometry height="480" width="8890" x="30" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="band-1" parent="1" style="rounded=0;fillColor=#FCFCFE;strokeColor=none;rounded=1;absoluteArcSize=1;arcSize=36;pointerEvents=0;" value="" vertex="1">
+                    <mxGeometry height="552" width="8890" x="30" y="688" as="geometry"/>
+                </mxCell>
+                <mxCell id="band-2" parent="1" style="rounded=0;fillColor=#F4F7FB;strokeColor=none;rounded=1;absoluteArcSize=1;arcSize=36;pointerEvents=0;" value="" vertex="1">
+                    <mxGeometry height="552" width="8890" x="30" y="1258" as="geometry"/>
+                </mxCell>
+                <mxCell id="band-3" parent="1" style="rounded=0;fillColor=#FAFBFE;strokeColor=none;rounded=1;absoluteArcSize=1;arcSize=36;pointerEvents=0;" value="" vertex="1">
+                    <mxGeometry height="735" width="8890" x="30" y="1828" as="geometry"/>
+                </mxCell>
+                <mxCell id="band-4" parent="1" style="rounded=0;fillColor=#F3F8F9;strokeColor=none;rounded=1;absoluteArcSize=1;arcSize=36;pointerEvents=0;" value="" vertex="1">
+                    <mxGeometry height="596" width="8890" x="30" y="2581" as="geometry"/>
+                </mxCell>
+                <mxCell id="band-5" parent="1" style="rounded=0;fillColor=#FFFBF2;strokeColor=none;rounded=1;absoluteArcSize=1;arcSize=36;pointerEvents=0;" value="" vertex="1">
+                    <mxGeometry height="595" width="8890" x="30" y="3195" as="geometry"/>
+                </mxCell>
+                <mxCell id="ib-zone" parent="1" style="rounded=0;fillColor=#EDF4FF;strokeColor=#5981B6;strokeWidth=3;dashed=1;dashPattern=6 4;rounded=1;absoluteArcSize=1;arcSize=45;pointerEvents=0;" value="" vertex="1">
+                    <mxGeometry height="3030" width="1450" x="65" y="713" as="geometry"/>
+                </mxCell>
+                <mxCell id="ib-zone-name" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=39;fontColor=#2A558F;fontStyle=1;" value="Интернет-банк" vertex="1">
+                    <mxGeometry height="62" width="640" x="860" y="722" as="geometry"/>
+                </mxCell>
+                <mxCell id="platform-zone" parent="1" style="rounded=0;fillColor=#EDFAF5;strokeColor=#338B80;strokeWidth=3;dashed=1;dashPattern=6 4;rounded=1;absoluteArcSize=1;arcSize=45;pointerEvents=0;" value="" vertex="1">
+                    <mxGeometry height="3030" width="4075" x="2235" y="713" as="geometry"/>
+                </mxCell>
+                <mxCell id="platform-zone-name" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=39;fontColor=#156C61;fontStyle=1;" value="Платформа депозитов" vertex="1">
+                    <mxGeometry height="62" width="2265" x="4030" y="722" as="geometry"/>
+                </mxCell>
+                <mxCell id="abs-zone" parent="1" style="rounded=0;fillColor=#EDF4FF;strokeColor=#5981B6;strokeWidth=3;dashed=1;dashPattern=6 4;rounded=1;absoluteArcSize=1;arcSize=45;pointerEvents=0;" value="" vertex="1">
+                    <mxGeometry height="3030" width="900" x="7970" y="713" as="geometry"/>
+                </mxCell>
+                <mxCell id="abs-zone-name" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=39;fontColor=#2A558F;fontStyle=1;" value="АБС" vertex="1">
+                    <mxGeometry height="62" width="515" x="8340" y="722" as="geometry"/>
+                </mxCell>
+                <mxCell id="break-1240" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="18" width="8862" x="44" y="1240" as="geometry"/>
+                </mxCell>
+                <mxCell id="rule-1240" parent="1" style="rounded=0;fillColor=#DBE4EE;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="3" width="8862" x="44" y="1248" as="geometry"/>
+                </mxCell>
+                <mxCell id="break-1810" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="18" width="8862" x="44" y="1810" as="geometry"/>
+                </mxCell>
+                <mxCell id="rule-1810" parent="1" style="rounded=0;fillColor=#DBE4EE;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="3" width="8862" x="44" y="1818" as="geometry"/>
+                </mxCell>
+                <mxCell id="break-2563" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="18" width="8862" x="44" y="2563" as="geometry"/>
+                </mxCell>
+                <mxCell id="rule-2563" parent="1" style="rounded=0;fillColor=#DBE4EE;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="3" width="8862" x="44" y="2571" as="geometry"/>
+                </mxCell>
+                <mxCell id="break-3177" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="18" width="8862" x="44" y="3177" as="geometry"/>
+                </mxCell>
+                <mxCell id="rule-3177" parent="1" style="rounded=0;fillColor=#DBE4EE;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="3" width="8862" x="44" y="3185" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend2" parent="1" style="text;html=0;whiteSpace=wrap;align=right;verticalAlign=middle;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=33;fontColor=#385572;fontStyle=0;" value="Нужно подтвердить двусторонний обмен с кол-центром, доступность процедур АБС и возможность CDC для Oracle." vertex="1">
+                    <mxGeometry height="90" width="6120" x="2750" y="3810" as="geometry"/>
+                </mxCell>
+                <mxCell id="old" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#663854;strokeColor=#663854;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#FFE2F1;margin-top:0px&quot;&gt;КЛИЕНТ&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#FFFFFF;margin-top:17px&quot;&gt;Клиент интернет-банка&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#FFF1F8;margin-top:17px&quot;&gt;Выбирает вклад, счёт и сумму,&lt;br&gt;подтверждает заявку СМС-кодом&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="258" width="780" x="75" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="new" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#663854;strokeColor=#663854;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#FFE2F1;margin-top:0px&quot;&gt;КЛИЕНТ&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#FFFFFF;margin-top:17px&quot;&gt;Новый клиент&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#FFF1F8;margin-top:17px&quot;&gt;Выбирает вклад на сайте,&lt;br&gt;указывает Ф. И. О. и телефон&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="258" width="740" x="1505" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="back" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#203D64;strokeColor=#203D64;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#FFFFFF;margin-top:0px&quot;&gt;Сотрудники банка&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#F1F6FF;margin-top:17px&quot;&gt;Оба бэк-офиса, контролёр качества&lt;br&gt;и руководство банка&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="258" width="820" x="2420" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="receiver" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#663854;strokeColor=#663854;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#FFFFFF;margin-top:0px&quot;&gt;Получатель СМС&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#FFF1F8;margin-top:17px&quot;&gt;Получает код, сообщения о ставке&lt;br&gt;и открытии вклада&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="258" width="790" x="4905" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="cc-staff" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#203D64;strokeColor=#203D64;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#C6DBFF;margin-top:0px&quot;&gt;СОТРУДНИК&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#FFFFFF;margin-top:17px&quot;&gt;Менеджер кол-центра&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#F1F6FF;margin-top:17px&quot;&gt;Работает только в системе&lt;br&gt;кол-центра&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="258" width="720" x="6700" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="front" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#203D64;strokeColor=#203D64;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#C6DBFF;margin-top:0px&quot;&gt;СОТРУДНИК&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#FFFFFF;margin-top:17px&quot;&gt;Сотрудник отделения&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#F1F6FF;margin-top:17px&quot;&gt;Проверяет документы клиента&lt;br&gt;при личном визите&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="258" width="700" x="7550" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="manager" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#203D64;strokeColor=#203D64;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#C6DBFF;margin-top:0px&quot;&gt;СОТРУДНИК&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#FFFFFF;margin-top:17px&quot;&gt;Менеджер депозитов&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#F1F6FF;margin-top:17px&quot;&gt;Подтверждает условия&lt;br&gt;по заявке в АБС&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="258" width="550" x="8365" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="ib-ui" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#E4EEFF;strokeColor=#92B0DF;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#285994;margin-top:0px&quot;&gt;БРАУЗЕР&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#14366D;margin-top:17px&quot;&gt;Личный кабинет&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:34px;font-weight:400;line-height:1.16;color:#1D416F;margin-top:17px&quot;&gt;Базовые и персональные ставки,&lt;br&gt;форма заявки&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="300" width="635" x="102.5" y="850" as="geometry"/>
+                </mxCell>
+                <mxCell id="site" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#E4EEFF;strokeColor=#92B0DF;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#285994;margin-top:0px&quot;&gt;PHP   ·   REACT.JS&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#14366D;margin-top:17px&quot;&gt;Сайт банка&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:34px;font-weight:400;line-height:1.16;color:#1D416F;margin-top:17px&quot;&gt;Показывает базовые ставки&lt;br&gt;и принимает заявки на депозит&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="300" width="590" x="1580" y="850" as="geometry"/>
+                </mxCell>
+                <mxCell id="office" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#D5F4EB;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;REACT.JS&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#0E4843;margin-top:17px&quot;&gt;Кабинет сотрудника&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:34px;font-weight:400;line-height:1.16;color:#194C45;margin-top:17px&quot;&gt;Реестр ставок, заявки, статусы и задания,&lt;br&gt;контроль качества звонков&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="300" width="890" x="2385" y="850" as="geometry"/>
+                </mxCell>
+                <mxCell id="cc" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#EEE9FF;strokeColor=#9784CD;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#604597;margin-top:0px&quot;&gt;REACT   ·   JAVA   ·   POSTGRESQL&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#38245D;margin-top:17px&quot;&gt;Система кол-центра&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:34px;font-weight:400;line-height:1.16;color:#38245D;margin-top:17px&quot;&gt;Задания, звонки, предложенные условия,&lt;br&gt;решение клиента и уведомления&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="300" width="720" x="7140" y="850" as="geometry"/>
+                </mxCell>
+                <mxCell id="delphi" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#E4EEFF;strokeColor=#92B0DF;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#285994;margin-top:0px&quot;&gt;DESKTOP   ·   DELPHI&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#14366D;margin-top:17px&quot;&gt;Клиент АБС&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:34px;font-weight:400;line-height:1.16;color:#1D416F;margin-top:17px&quot;&gt;Поиск заявки, проверка документов,&lt;br&gt;подтверждение условий менеджером&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="300" width="740" x="8050" y="850" as="geometry"/>
+                </mxCell>
+                <mxCell id="monolith" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#E4EEFF;strokeColor=#92B0DF;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#285994;margin-top:0px&quot;&gt;ASP.NET MVC 4.5  ·  .NET Framework 4.5&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#14366D;margin-top:17px&quot;&gt;Монолит интернет-банка&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#1D416F;margin-top:17px&quot;&gt;Проверяет сессию клиента&lt;br&gt;и его права на счёт&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="288" width="570" x="135" y="1390" as="geometry"/>
+                </mxCell>
+                <mxCell id="ib-adapter" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#D5F4EB;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;JAVA   ·   SPRING BOOT&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:42px;font-weight:700;line-height:1.16;color:#0E4843;margin-top:17px&quot;&gt;Адаптер вкладов&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#194C45;margin-top:17px&quot;&gt;Связывает интернет-банк&lt;br&gt;с платформой и Kafka&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="288" width="520" x="930" y="1390" as="geometry"/>
+                </mxCell>
+                <mxCell id="lb" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#D5F4EB;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;HTTPS   ·   ДВА ЦОД&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#0E4843;margin-top:17px&quot;&gt;Балансировщик&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#194C45;margin-top:17px&quot;&gt;Распределяет запросы между&lt;br&gt;доступными экземплярами BFF&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="288" width="610" x="2295" y="1390" as="geometry"/>
+                </mxCell>
+                <mxCell id="platform-bff" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#09665F;strokeColor=#09665F;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#AEF5E7;margin-top:0px&quot;&gt;JAVA   ·   SPRING BOOT&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:42px;font-weight:700;line-height:1.16;color:#FFFFFF;margin-top:17px&quot;&gt;BFF платформы&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#E9FFFA;margin-top:17px&quot;&gt;Передаёт сессию на проверку, собирает ответы.&lt;br&gt;Передаёт запросы предметным сервисам&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="288" width="900" x="3190" y="1390" as="geometry"/>
+                </mxCell>
+                <mxCell id="sms" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#E3F3FF;strokeColor=#6FA5CC;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#295E8C;margin-top:0px&quot;&gt;СИСТЕМА БАНКА&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:42px;font-weight:700;line-height:1.16;color:#183F65;margin-top:17px&quot;&gt;СМС-шлюз&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#183F65;margin-top:17px&quot;&gt;Передаёт сообщения и получает&lt;br&gt;отчёты о доставке&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="288" width="600" x="6410" y="1390" as="geometry"/>
+                </mxCell>
+                <mxCell id="auth" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#D5F4EB;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;JAVA   ·   SPRING BOOT&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#0E4843;margin-top:17px&quot;&gt;Аутентификация&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#194C45;margin-top:17px&quot;&gt;Проверяет сессии клиентов&lt;br&gt;и сотрудников, выдаёт&lt;br&gt;токены платформы&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="310" width="505" x="2287.5" y="2020" as="geometry"/>
+                </mxCell>
+                <mxCell id="rates" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#D5F4EB;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;JAVA   ·   SPRING BOOT&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#0E4843;margin-top:17px&quot;&gt;Каталог и ставки&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#194C45;margin-top:17px&quot;&gt;Формирует и публикует&lt;br&gt;ставки, проверяет версию&lt;br&gt;предложения&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="310" width="510" x="2995" y="2020" as="geometry"/>
+                </mxCell>
+                <mxCell id="app" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#D5F4EB;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;JAVA   ·   SPRING BOOT&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#0E4843;margin-top:17px&quot;&gt;Обращения и заявки&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#194C45;margin-top:17px&quot;&gt;Назначает задания, хранит&lt;br&gt;итоги звонков и нарушения,&lt;br&gt;проверяет код и согласие&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="310" width="510" x="3725" y="2020" as="geometry"/>
+                </mxCell>
+                <mxCell id="bus" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;rounded=1;absoluteArcSize=1;arcSize=34;strokeWidth=3;fillColor=#FFF1D1;strokeColor=#D59E43;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#8D5400;margin-top:0px&quot;&gt;БРОКЕР СООБЩЕНИЙ&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:46px;font-weight:700;line-height:1.16;color:#69410A;margin-top:17px&quot;&gt;Apache Kafka&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:33px;font-weight:400;line-height:1.16;color:#69410A;margin-top:17px&quot;&gt;Версии ставок и справочников, задания, итоги звонков,&lt;br&gt;команды, результаты операций и изменения из Oracle&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="306" width="1520" x="3830" y="3307" as="geometry"/>
+                </mxCell>
+                <mxCell id="read" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#D5F4EB;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;JAVA   ·   SPRING BOOT&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#0E4843;margin-top:17px&quot;&gt;Проекции АБС (CQRS)&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#194C45;margin-top:17px&quot;&gt;Применяет изменения из Kafka.&lt;br&gt;Возвращает данные заявки&lt;br&gt;и время их актуальности&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="310" width="600" x="4470" y="2020" as="geometry"/>
+                </mxCell>
+                <mxCell id="int" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;rounded=1;absoluteArcSize=1;arcSize=34;strokeWidth=3;fillColor=#D5F4EB;strokeColor=#6CB9AA;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;JAVA   ·   SPRING BOOT&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#0E4843;margin-top:17px&quot;&gt;Сервис интеграции&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#0E4843;margin-top:17px&quot;&gt;Кол-центр, команды в АБС,&lt;br&gt;лимиты и сверка в Oracle.&lt;br&gt;Запросы к проекциям&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="310" width="560" x="5390" y="2020" as="geometry"/>
+                </mxCell>
+                <mxCell id="carrier" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#EFF1F6;strokeColor=#9DAFC6;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#455F7B;margin-top:0px&quot;&gt;ВНЕШНЯЯ СИСТЕМА&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:42px;font-weight:700;line-height:1.16;color:#203852;margin-top:17px&quot;&gt;Телеком-оператор&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#284864;margin-top:17px&quot;&gt;Доставляет код и уведомления&lt;br&gt;на телефон клиента&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="310" width="600" x="6410" y="2020" as="geometry"/>
+                </mxCell>
+                <mxCell id="ib-sql" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=24;spacingTop=16;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#E4EEFF;strokeColor=#92B0DF;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#285994;margin-top:0px&quot;&gt;БАЗА ДАННЫХ   ·   MS SQL&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#14366D;margin-top:17px&quot;&gt;Данные клиентов&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#1D416F;margin-top:17px&quot;&gt;Клиенты и счета&lt;br&gt;интернет-банка&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="302" width="580" x="130" y="2714" as="geometry"/>
+                </mxCell>
+                <mxCell id="ib-cache" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=24;spacingTop=16;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#F4FCF9;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family: Arial; font-size: 27px; font-weight: 700; line-height: 1.16; color: rgb(9, 108, 92); margin-top: 0px;&quot;&gt;БАЗА ДАННЫХ   ·   MS SQL&lt;/div&gt;&lt;div style=&quot;font-family: Arial; font-size: 39px; font-weight: 700; line-height: 1.16; color: rgb(13, 81, 72); margin-top: 17px;&quot;&gt;Локальная копия&lt;/div&gt;&lt;div style=&quot;font-family: Arial; font-size: 31px; font-weight: 400; line-height: 1.16; color: rgb(33, 75, 73); margin-top: 17px;&quot;&gt;Версии ставок и&lt;br&gt;справочников&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="302" width="540" x="830" y="2714" as="geometry"/>
+                </mxCell>
+                <mxCell id="auth-db" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=24;spacingTop=16;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#F4FCF9;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;БАЗА ДАННЫХ   ·   MS SQL&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#0D5148;margin-top:17px&quot;&gt;БД аутентификации&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#214B49;margin-top:17px&quot;&gt;Сессии платформы&lt;br&gt;и сведения об их отзыве&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="302" width="510" x="2285" y="2714" as="geometry"/>
+                </mxCell>
+                <mxCell id="db-rates" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=24;spacingTop=16;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#F4FCF9;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;БАЗА ДАННЫХ   ·   MS SQL&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#0D5148;margin-top:17px&quot;&gt;БД каталога&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#214B49;margin-top:17px&quot;&gt;Реестр ставок, продукты&lt;br&gt;и сроки действия&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="302" width="510" x="2995" y="2714" as="geometry"/>
+                </mxCell>
+                <mxCell id="connect" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#FFF1D1;strokeColor=#D59E43;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#8D5400;margin-top:0px&quot;&gt;KAFKA CONNECT   ·   DEBEZIUM&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:40px;font-weight:700;line-height:1.16;color:#6C4104;margin-top:17px&quot;&gt;Публикация изменений&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:32px;font-weight:400;line-height:1.16;color:#6C4104;margin-top:17px&quot;&gt;Читает изменения реестра ставок&lt;br&gt;и Outbox сервиса заявок&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="306" width="605" x="2937.5" y="3307" as="geometry"/>
+                </mxCell>
+                <mxCell id="db-app" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=24;spacingTop=16;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#F4FCF9;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;БАЗА ДАННЫХ   ·   MS SQL&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#0D5148;margin-top:17px&quot;&gt;БД заявок&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#214B49;margin-top:17px&quot;&gt;Заявки, задания, итоги,&lt;br&gt;нарушения, согласия,&lt;br&gt;СМС, Inbox и Outbox&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="302" width="510" x="3725" y="2714" as="geometry"/>
+                </mxCell>
+                <mxCell id="read-db" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=24;spacingTop=16;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#F4FCF9;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;БАЗА ДАННЫХ   ·   MS SQL&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#0D5148;margin-top:17px&quot;&gt;Модель чтения АБС&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#214B49;margin-top:17px&quot;&gt;Статус заявки, идентификация,&lt;br&gt;согласованные условия&lt;br&gt;и результат открытия&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="302" width="600" x="4470" y="2714" as="geometry"/>
+                </mxCell>
+                <mxCell id="capture" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=34;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#FFF1D1;strokeColor=#D59E43;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#8D5400;margin-top:0px&quot;&gt;KAFKA CONNECT   ·   CDC&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:43px;font-weight:700;line-height:1.16;color:#6C4104;margin-top:17px&quot;&gt;CDC Oracle&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:32px;font-weight:400;line-height:1.16;color:#6C4104;margin-top:17px&quot;&gt;Передаёт в Kafka изменения&lt;br&gt;по заявкам на вклады&lt;br&gt;после фиксации в АБС&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="306" width="650" x="5575" y="3307" as="geometry"/>
+                </mxCell>
+                <mxCell id="int-db" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=24;spacingTop=16;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#F4FCF9;strokeColor=#6CB9AA;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#096C5C;margin-top:0px&quot;&gt;БАЗА ДАННЫХ   ·   MS SQL&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#0D5148;margin-top:17px&quot;&gt;БД интеграции&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#214B49;margin-top:17px&quot;&gt;Журнал обмена, статусы,&lt;br&gt;Inbox и Outbox&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="302" width="570" x="5385" y="2714" as="geometry"/>
+                </mxCell>
+                <mxCell id="oracle" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=24;spacingTop=16;html=1;whiteSpace=wrap;fontFamily=Arial;align=center;verticalAlign=middle;spacing=0;shadow=0;fillColor=#E4EEFF;strokeColor=#92B0DF;strokeWidth=3;" value="&lt;div style=&quot;font-family:Arial;font-size:27px;font-weight:700;line-height:1.16;color:#285994;margin-top:0px&quot;&gt;ORACLE   ·   PL/SQL&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:39px;font-weight:700;line-height:1.16;color:#14366D;margin-top:17px&quot;&gt;Основная БД АБС&lt;/div&gt;&lt;div style=&quot;font-family:Arial;font-size:31px;font-weight:400;line-height:1.16;color:#1D416F;margin-top:17px&quot;&gt;Идентификация, ставка&lt;br&gt;и открытие вклада&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="302" width="750" x="8045" y="2714" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-old-ib-ui" edge="1" parent="1" source="old" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.4423077;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="ib-ui" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Счёт, сумма, код&lt;br&gt;HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.32" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-new-site" edge="1" parent="1" source="new" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="site" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Выбор вклада, Ф. И. О., телефон&lt;br&gt;HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.32" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-back-office" edge="1" parent="1" source="back" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="office" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Доступ по роли&lt;br&gt;HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.32" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-carrier-receiver" edge="1" parent="1" source="carrier" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;" target="receiver" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;СМС-код и уведомления&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.4425007" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="7070" y="2175"/>
+                            <mxPoint x="7070" y="605"/>
+                            <mxPoint x="5300" y="605"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-cc-staff-cc" edge="1" parent="1" source="cc-staff" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=block;startFill=1;startSize=12;exitX=0.8333333;exitY=1;exitPerimeter=0;entryX=0.2222222;entryY=0;entryPerimeter=0;" target="cc" value="&lt;div style=&quot;font-size:29px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Заявка, звонок, итог,&lt;br&gt;условия и уведомления&lt;br&gt;HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.28" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-front-delphi" edge="1" parent="1" source="front" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.8714286;exitY=1;exitPerimeter=0;entryX=0.1486486;entryY=0;entryPerimeter=0;" target="delphi" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Идентификация&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.36" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-manager-delphi" edge="1" parent="1" source="manager" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.7972973;entryY=0;entryPerimeter=0;" target="delphi" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Решение по заявке&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.36" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-ib-ui-monolith" edge="1" parent="1" source="ib-ui" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="monolith" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Заявка, код&lt;br&gt;HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-monolith-ib-adapter" edge="1" parent="1" source="monolith" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="ib-adapter" value="&lt;div style=&quot;font-size:27px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Сессия,&lt;br&gt;заявка, код&lt;br&gt;HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.09" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-lb-platform-bff" edge="1" parent="1" source="lb" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="platform-bff" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Запросы&lt;br&gt;HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-platform-bff-auth" edge="1" parent="1" source="platform-bff" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.0777778;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="auth" value="&lt;div style=&quot;font-size:29px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Проверка сессии   ·   HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.1676083" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="3260" y="1760"/>
+                            <mxPoint x="2540" y="1760"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-auth-auth-db" edge="1" parent="1" source="auth" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="auth-db" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Сессии   ·   SQL / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-office-lb" edge="1" parent="1" source="office" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.4550562;exitY=1;exitPerimeter=0;entryX=0.8114754;entryY=0;entryPerimeter=0;" target="lb" value="&lt;div style=&quot;font-size:29px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Ставки, заявки,&lt;br&gt;контроль · HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-platform-bff-rates" edge="1" parent="1" source="platform-bff" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.2111111;exitY=1;exitPerimeter=0;entryX=0.754902;entryY=0;entryPerimeter=0;" target="rates" value="&lt;div style=&quot;font-size:29px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Каталог, публикация&lt;br&gt;HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.04" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-app-rates" edge="1" parent="1" source="app" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="rates" value="&lt;div style=&quot;font-size:29px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Сверка&lt;br&gt;ставки&lt;br&gt;HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-bus-app" edge="1" parent="1" source="bus" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#A76408;fontFamily=Arial;fontSize=28;fontColor=#804905;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;dashed=1;dashPattern=5 3;exitX=0.3059211;exitY=0;exitPerimeter=0;entryX=0.6176471;entryY=1;entryPerimeter=0;" target="app" value="&lt;div style=&quot;font-size:26px;line-height:1.18;color:#804905;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Итоги и команды&lt;br&gt;Kafka / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.6631494" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="4295" y="2410"/>
+                            <mxPoint x="4040" y="2410"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-bus-int" edge="1" parent="1" source="bus" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#A76408;fontFamily=Arial;fontSize=28;fontColor=#804905;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;dashed=1;dashPattern=5 3;exitX=0.8552632;exitY=0;exitPerimeter=0;entryX=0.1071429;entryY=1;entryPerimeter=0;" target="int" value="&lt;div style=&quot;font-size:25px;line-height:1.18;color:#804905;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Команды&lt;br&gt;Kafka / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.6453354" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="5130" y="2400"/>
+                            <mxPoint x="5450" y="2400"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-int-bus" edge="1" parent="1" source="int" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#A76408;fontFamily=Arial;fontSize=28;fontColor=#804905;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;dashed=1;dashPattern=5 3;exitX=0.2321429;exitY=1;exitPerimeter=0;entryX=0.9210526;entryY=0;entryPerimeter=0;" target="bus" value="&lt;div style=&quot;font-size:25px;line-height:1.18;color:#804905;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Результаты&lt;br&gt;Kafka / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.5185478" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="5520" y="2490"/>
+                            <mxPoint x="5230" y="2490"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-sms-carrier" edge="1" parent="1" source="sms" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=block;startFill=1;startSize=12;exitX=0.6333333;exitY=1;exitPerimeter=0;entryX=0.6333333;entryY=0;entryPerimeter=0;" target="carrier" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;СМС, отчёты&lt;br&gt;о доставке&lt;/div&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-platform-bff-app" edge="1" parent="1" source="platform-bff" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.7444444;exitY=1;exitPerimeter=0;entryX=0.2647059;entryY=0;entryPerimeter=0;" target="app" value="&lt;div style=&quot;font-size:29px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Заявки, статусы, коды,&lt;br&gt;задания и контроль&lt;br&gt;HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.04" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-app-sms" edge="1" parent="1" source="app" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=block;startFill=1;startSize=12;exitX=0.7745098;exitY=0;exitPerimeter=0;entryX=0.2333333;entryY=1;entryPerimeter=0;" target="sms" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;СМС-код, уведомления и отчёты   ·   TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.0497835" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="4120" y="1780"/>
+                            <mxPoint x="6550" y="1780"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-app-int" edge="1" parent="1" source="app" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.9117647;exitY=0;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="int" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Просмотр статуса заявки   ·   HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="4190" y="1930"/>
+                            <mxPoint x="5670" y="1930"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-int-read" edge="1" parent="1" source="int" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="read" value="&lt;div style=&quot;font-size:30px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Запрос&lt;br&gt;статуса&lt;br&gt;HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-read-read-db" edge="1" parent="1" source="read" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="read-db" value="&lt;div style=&quot;font-size:29px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Чтение и обновление&lt;br&gt;SQL / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.32" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-oracle-capture" edge="1" parent="1" source="oracle" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#A76408;fontFamily=Arial;fontSize=28;fontColor=#804905;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;dashed=1;dashPattern=5 3;exitX=0.5;exitY=1;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="capture" value="&lt;div style=&quot;font-size:32px;line-height:1.18;color:#804905;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Зафиксированные изменения по заявкам   ·   CDC / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.1682455" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="8420" y="3460"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-capture-bus" edge="1" parent="1" source="capture" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#A76408;fontFamily=Arial;fontSize=28;fontColor=#804905;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;dashed=1;dashPattern=5 3;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="bus" value="&lt;div style=&quot;font-size:28px;line-height:1.18;color:#804905;padding:3px 6px;background-color:#FFFFFF&quot;&gt;События&lt;br&gt;АБС&lt;br&gt;Kafka / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.06" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-bus-read" edge="1" parent="1" source="bus" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#A76408;fontFamily=Arial;fontSize=28;fontColor=#804905;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;dashed=1;dashPattern=5 3;exitX=0.3684211;exitY=0;exitPerimeter=0;entryX=0.2166667;entryY=1;entryPerimeter=0;" target="read" value="&lt;div style=&quot;font-size:27px;line-height:1.18;color:#804905;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Изменения&lt;br&gt;Kafka / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.5703454" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="4390" y="2480"/>
+                            <mxPoint x="4600" y="2480"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-site-lb" edge="1" parent="1" source="site" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.1885246;entryY=0;entryPerimeter=0;" target="lb" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Каталог и заявка   ·   HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.0516129" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1875" y="1290"/>
+                            <mxPoint x="2410" y="1290"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-ib-adapter-lb" edge="1" parent="1" source="ib-adapter" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="lb" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Предложения, заявки и СМС-код   ·   HTTPS&lt;/div&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-int-cc" edge="1" parent="1" source="int" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.9107143;exitY=1;exitPerimeter=0;entryX=0.2777778;entryY=1;entryPerimeter=0;" target="cc" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Задания&lt;br&gt;и уведомления&lt;br&gt;TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.7192029" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="5900" y="2400"/>
+                            <mxPoint x="7340" y="2400"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-cc-int" edge="1" parent="1" source="cc" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.7638889;exitY=1;exitPerimeter=0;entryX=0.7678571;entryY=1;entryPerimeter=0;" target="int" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Статусы, итоги звонков&lt;br&gt;и условия · TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.7750616" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="7690" y="2510"/>
+                            <mxPoint x="5820" y="2510"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-int-oracle" edge="1" parent="1" source="int" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=block;startFill=1;startSize=12;exitX=0.625;exitY=1;exitPerimeter=0;entryX=0.18;entryY=0;entryPerimeter=0;" target="oracle" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Команды, подтверждения и критическая сверка   ·   PL/SQL по TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.0764873" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="5740" y="2630"/>
+                            <mxPoint x="8180" y="2630"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-delphi-oracle" edge="1" parent="1" source="delphi" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.6486486;exitY=1;exitPerimeter=0;entryX=0.6466667;entryY=0;entryPerimeter=0;" target="oracle" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Условия и статусы&lt;br&gt;PL/SQL&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.08" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-int-int-db" edge="1" parent="1" source="int" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.4107143;exitY=1;exitPerimeter=0;entryX=0.4122807;entryY=0;entryPerimeter=0;" target="int-db" value="&lt;div style=&quot;font-size:28px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Операции&lt;br&gt;SQL / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.06" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-monolith-ib-sql" edge="1" parent="1" source="monolith" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="ib-sql" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Клиент, счёт&lt;br&gt;SQL / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.04" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-ib-adapter-ib-cache" edge="1" parent="1" source="ib-adapter" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.3269231;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="ib-cache" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Чтение и обновление&lt;br&gt;SQL / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.04" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-rates-db-rates" edge="1" parent="1" source="rates" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="db-rates" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Ставки и версии&lt;br&gt;SQL / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-app-db-app" edge="1" parent="1" source="app" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#395773;fontFamily=Arial;fontSize=28;fontColor=#1C3856;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.245098;exitY=1;exitPerimeter=0;entryX=0.245098;entryY=0;entryPerimeter=0;" target="db-app" value="&lt;div style=&quot;font-size:29px;line-height:1.18;color:#1C3856;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Заявки и Outbox&lt;br&gt;SQL / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="0.14" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-db-rates-connect" edge="1" parent="1" source="db-rates" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#A76408;fontFamily=Arial;fontSize=28;fontColor=#804905;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;dashed=1;dashPattern=5 3;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5165289;entryY=0;entryPerimeter=0;" target="connect" value="&lt;div style=&quot;font-size:29px;line-height:1.18;color:#804905;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Ставки   ·   CDC / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.12" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-db-app-connect" edge="1" parent="1" source="db-app" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#A76408;fontFamily=Arial;fontSize=28;fontColor=#804905;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;dashed=1;dashPattern=5 3;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.8636364;entryY=0;entryPerimeter=0;" target="connect" value="&lt;div style=&quot;font-size:29px;line-height:1.18;color:#804905;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Outbox   ·   CDC / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.1516646" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="3980" y="3100"/>
+                            <mxPoint x="3460" y="3100"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="flow-connect-bus" edge="1" parent="1" source="connect" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#A76408;fontFamily=Arial;fontSize=28;fontColor=#804905;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;dashed=1;dashPattern=5 3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="bus" value="&lt;div style=&quot;font-size:29px;line-height:1.18;color:#804905;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Ставки,&lt;br&gt;команды&lt;br&gt;Kafka / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.04" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow-bus-ib-adapter" edge="1" parent="1" source="bus" style="jumpStyle=arc;jumpSize=22;edgeStyle=none;noEdgeStyle=1;rounded=1;arcSize=14;html=1;endArrow=block;endFill=1;endSize=13;strokeWidth=4.5;strokeColor=#A76408;fontFamily=Arial;fontSize=28;fontColor=#804905;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;dashed=1;dashPattern=5 3;exitX=0.2039474;exitY=1;exitPerimeter=0;entryX=0.9230769;entryY=1;entryPerimeter=0;" target="ib-adapter" value="&lt;div style=&quot;font-size:31px;line-height:1.18;color:#804905;padding:3px 6px;background-color:#FFFFFF&quot;&gt;Версии ставок и изменения справочников   ·   Kafka / TLS&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.403209" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="4140" y="3680"/>
+                            <mxPoint x="1410" y="3680"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
